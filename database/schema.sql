@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS techcreate_db
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE techcreate_db;
+
+CREATE TABLE IF NOT EXISTS contact_messages (
+  id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL,
+  subject VARCHAR(150) NOT NULL,
+  message VARCHAR(3000) NOT NULL,
+  created_at DATETIME NOT NULL
+);
